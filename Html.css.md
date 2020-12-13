@@ -1,7 +1,7 @@
 
 <html>
     <link title="stylesheet"
-     href="
+     href="CSS.Algoritmika"/>
     <body>
         <header>
             <a href="#price">Прайс-лист</a> <a href="#reviews">Отзывы</a> <a href="#photos">Фотографии</a>
